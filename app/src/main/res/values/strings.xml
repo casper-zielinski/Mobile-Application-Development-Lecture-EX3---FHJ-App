@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">FHJ App</string>
+
+    <!-- LOGIN SCREEN -->
+    <string name="tv_login_title_text">Welcome!</string>
+    <string name="tv_login_donthaveaccount_text">Don\'t have an account?</string>
+    <string name="tv_login_register_text"><u>Register</u></string>
+    <string name="tv_login_forgotpassword_text"><u>Forgot Password?</u></string>
+    <string name="et_login_email_hint">E-Mail</string>
+    <string name="et_login_password_hint">Password</string>
+    <string name="btn_login_login_text">Login</string>
+
+
+    <!-- REGISTER SCREEN -->
+    <string name="tv_register_header_text">CREATE AN ACCOUNT</string>
+    <string name="tv_register_alreadyhaveanaccount_text">Already have an account?</string>
+    <string name="tv_register_login_text"><u>Login</u></string>
+    <string name="til_register_firstname_hint">First name</string>
+    <string name="til_register_lastname_hint">Last name</string>
+    <string name="til_register_confirmpassword_hint">Confirm password</string>
+    <string name="cb_register_termsandcondition_text">I Agree to the <u>Terms and Condition</u></string>
+    <string name="btn_register_register_text">Register</string>
+
+    <!-- FORGOT-PASSWORD SCREEN -->
+    <string name="tv_forgotpassword_description_text">Enter an e-mail address to reset your password</string>
+    <string name="btn_forgotpassword_submit_text">SEND E-MAIL</string>
+    <string name="tv_forgotpassword_header_text">FORGOT PASSWORD?</string>
+</resources>
