@@ -25,4 +25,5 @@
     <string name="tv_forgotpassword_description_text">Enter an e-mail address to reset your password</string>
     <string name="btn_forgotpassword_submit_text">SEND E-MAIL</string>
     <string name="tv_forgotpassword_header_text">FORGOT PASSWORD?</string>
+    <string name="dashboard">Welcome to the Dashboard</string>
 </resources>
